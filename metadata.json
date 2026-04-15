@@ -1,0 +1,6 @@
+{
+  "name": "AutoGrade",
+  "description": "Automatic feedback generator for student answers using AI grading against rubrics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
